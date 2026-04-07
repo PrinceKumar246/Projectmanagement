@@ -1,0 +1,24 @@
+{
+  "name": "projectmanagement",
+  "version": "1.0.0",
+  "description": "Scalable backend service for a project management system featuring JWT authentication, role-based access control, and task management.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "[\"project-management\"",
+    "\"nodejs\"",
+    "\"express\"",
+    "\"mongodb\"",
+    "\"jwt\"",
+    "\"api\"",
+    "\"task-manager\"]"
+  ],
+  "author": "Prince Kumar Mishra",
+  "license": "ISC",
+  "devDependencies": {
+    "prettier": "3.8.1"
+  }
+}
